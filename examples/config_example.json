@@ -1,0 +1,14 @@
+{
+  "comment_title": "Your call?",
+  "comment_sub": "Comment L or S before the reveal",
+  "answer_label": "Our trading system:",
+  "exit_win": "Trailing stop exit",
+  "exit_loss": "Stop-loss exit",
+  "result_note": "ROI on margin",
+  "end_title": "Real trade",
+  "account_note": "live Bybit account",
+  "cta": "Signals in bio",
+  "disclaimer": "Not financial advice. Leverage can lose you money.",
+  "caption": "LONG or SHORT? ${sym}, {tf} chart. Comment your call before the reveal. Real trade on our live Bybit account ({lev}x, fees included). Signals: link in bio. NFA",
+  "hashtags": "#crypto #bybit #trading #{sym_lower}"
+}

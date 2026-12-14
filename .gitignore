@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.mp4
+*.log
+sent*.json
+out/
+# never commit keys or private data
+secrets*.yaml
+*.env
+.env
